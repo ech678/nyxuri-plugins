@@ -1,0 +1,36 @@
+# Community Shell UI plugin (desktopwidgets): runtime-only — the switch lives
+# in the ledger and the running shell projects it; no files ship to ~/.config.
+schemaVersion = 1
+id = "desktopwidgets"
+kinds = ["surface:desktop"]
+support = "community"
+label = "Desktop Widgets"
+description = { zh = "可在桌面上自由摆放、缩放与配置的模块化小组件（时钟、天气、待办、便签、媒体、频谱等）", en = "Modular desktop widgets with free positioning, resizing, and editor overlay (clock, weather, todo, notes, media, visualizer, and more)" }
+order = 25
+
+[entryPoints]
+"surface:desktop" = "DesktopWidgetsHost.qml"
+
+[[settings]]
+id = "desktop-widgets"
+source = "DesktopWidgetsSettingsPage.qml"
+title = "Desktop widgets"
+description = "Widgets, layout editor, and appearance"
+context = "ControlCenterWindow"
+icon = "widgets"
+group = "surfaces"
+order = 55
+aliases = ["widgets", "desktopwidgets"]
+
+[[actions]]
+id = "nyxuri:desktop-widgets:edit"
+target = "desktop-widgets"
+method = "edit"
+availability = "always"
+
+[actions.search]
+title = "Edit desktop widgets"
+description = "Add, move, resize, and configure desktop widgets"
+context = "SpotlightActions"
+icon = "dashboard_customize"
+aliases = ["widgets", "desktop", "layout"]

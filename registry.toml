@@ -1,0 +1,28 @@
+schemaVersion = 1
+
+[[plugins]]
+id = "nvim"
+label = "Neovim"
+kinds = ["config"]
+target = "~/.config/nvim"
+source = "https://github.com/ech678/nyxuri-plugins#plugins/nvim"
+author = "ruijieking"
+origin = "https://github.com/ech678/Nyxuri/pull/211"
+description = { zh = "Neovim 编辑器配置（LazyVim 发行版 + 中文化提示与快捷键说明）", en = "Neovim config (LazyVim distribution with Chinese UI hints)" }
+
+[[plugins]]
+id = "desktopwidgets"
+label = "Desktop Widgets"
+kinds = ["surface:desktop"]
+source = "https://github.com/ech678/nyxuri-plugins#shell/desktopwidgets"
+author = "ech678"
+description = { zh = "可在桌面上自由摆放、缩放与配置的模块化小组件（时钟、天气、待办、便签、媒体、频谱等）", en = "Modular desktop widgets with free positioning, resizing, and editor overlay" }
+
+[[plugins]]
+id = "orbit-translate"
+label = "Orbit Translate"
+kinds = ["config"]
+source = "https://github.com/WALKERKILLER/orbit-translate"
+author = "WALKERKILLER"
+external = true
+description = { zh = "Niri / Wayland 轻量级一次性划词翻译浮窗", en = "One-shot selection translator for Niri / Wayland" }

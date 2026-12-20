@@ -4,7 +4,7 @@
 
 # nyxuri-plugins
 
-Official community plugin collection and registry for [Nyxuri](https://github.com/ech678/Nyxuri) and Nyxuri Shell.
+Community plugin collection and registry for [Nyxuri](https://github.com/ech678/Nyxuri) and Nyxuri Shell.
 
 - Config plugins live in `plugins/<id>/`; Shell UI plugins live in `shell/<id>/`.
 - Independently maintained plugins (such as [orbit-translate](https://github.com/WALKERKILLER/orbit-translate)) stay in their own repositories and are indexed in [`registry.toml`](registry.toml).

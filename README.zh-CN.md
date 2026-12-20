@@ -4,7 +4,7 @@
 
 # nyxuri-plugins
 
-[Nyxuri](https://github.com/ech678/Nyxuri) 与 Nyxuri Shell 的官方社区插件合集与索引仓库。
+[Nyxuri](https://github.com/ech678/Nyxuri) 与 Nyxuri Shell 的社区插件合集与索引仓库。
 
 - 配置插件放在 `plugins/<id>/`，Shell UI 插件放在 `shell/<id>/`。
 - 独立仓库维护的插件（例如 [orbit-translate](https://github.com/WALKERKILLER/orbit-translate)）只在 [`registry.toml`](registry.toml) 中登记，不必迁入本仓。

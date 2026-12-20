@@ -1,0 +1,38 @@
+# Community Shell service plugin (browser-m3): syncs Nyxuri Material You
+# wallpaper palette to Chromium-based browsers (MV3 unpacked theme extension +
+# optional managed BrowserThemeColor policy file).
+# Firefox Material You sync is already built into Nyxuri main (commit 9bd33082).
+schemaVersion = 1
+id = "browser-m3"
+kinds = ["service"]
+support = "community"
+label = "Browser Material You"
+description = { zh = "将壁纸取色同步到 Chromium 系浏览器（MV3 主题扩展与策略色）", en = "Sync wallpaper Material You palette to Chromium browsers (MV3 theme extension and managed policy color)" }
+order = 90
+
+[entryPoints]
+service = "BrowserM3Host.qml"
+
+[[settings]]
+id = "browser-m3"
+source = "BrowserM3SettingsPage.qml"
+title = "Browser theme sync"
+description = "Chromium Material You palette sync and policy authorization"
+context = "ControlCenterWindow"
+icon = "public"
+group = "personalization"
+order = 25
+aliases = ["browser", "chrome", "chromium", "edge", "brave", "material-you"]
+
+[[actions]]
+id = "nyxuri:browser-m3:sync"
+target = "browser-m3"
+method = "sync"
+availability = "always"
+
+[actions.search]
+title = "Sync browser theme"
+description = "Update Chromium Material You theme extension palette"
+context = "SpotlightActions"
+icon = "public"
+aliases = ["chrome", "browser", "theme", "sync"]

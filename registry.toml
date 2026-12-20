@@ -19,6 +19,15 @@ author = "ech678"
 description = { zh = "可在桌面上自由摆放、缩放与配置的模块化小组件（时钟、天气、待办、便签、媒体、频谱等）", en = "Modular desktop widgets with free positioning, resizing, and editor overlay" }
 
 [[plugins]]
+id = "browser-m3"
+label = "Browser Material You"
+kinds = ["service"]
+source = "https://github.com/ech678/nyxuri-plugins#shell/browser-m3"
+author = "StarWhiteIsBusy"
+origin = "https://github.com/ech678/Nyxuri/pull/209"
+description = { zh = "将壁纸取色同步到 Chromium 系浏览器（MV3 主题扩展与需确认的提权策略色）", en = "Sync wallpaper Material You palette to Chromium browsers (MV3 theme extension and opt-in privileged policy color)" }
+
+[[plugins]]
 id = "orbit-translate"
 label = "Orbit Translate"
 kinds = ["config"]

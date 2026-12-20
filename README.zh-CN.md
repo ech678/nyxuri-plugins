@@ -16,6 +16,7 @@
 | --- | --- | --- | --- | --- |
 | `nvim` | `config` (`~/.config/nvim`) | Neovim 配置（LazyVim + 中文化提示与快捷键说明） | `nyxuri add https://github.com/ech678/nyxuri-plugins#plugins/nvim --enable` | [ruijieking](https://github.com/ruijieking)（源自 [Nyxuri#211](https://github.com/ech678/Nyxuri/pull/211)） |
 | `desktopwidgets` | `surface:desktop` | 模块化桌面小组件（时钟、天气、待办、便签、媒体、频谱、编辑器） | `nyxuri add https://github.com/ech678/nyxuri-plugins#shell/desktopwidgets --enable` | [ech678](https://github.com/ech678) |
+| `browser-m3` | `service` | 将壁纸取色同步到 Chromium 系浏览器（MV3 主题扩展 + 二次确认后的 `pkexec` 策略色；Firefox 同步已内置于 Nyxuri） | `nyxuri add https://github.com/ech678/nyxuri-plugins#shell/browser-m3 --enable` | [StarWhiteIsBusy](https://github.com/StarWhiteIsBusy)（源自 [Nyxuri#209](https://github.com/ech678/Nyxuri/pull/209)） |
 | `orbit-translate` | `config`（独立仓） | Niri / Wayland 轻量级一次性划词翻译浮窗 | `nyxuri add https://github.com/WALKERKILLER/orbit-translate --enable` | [WALKERKILLER](https://github.com/WALKERKILLER) |
 
 > 本仓合集插件也支持 `--path` 参数：`nyxuri add https://github.com/ech678/nyxuri-plugins --path plugins/nvim --enable`。

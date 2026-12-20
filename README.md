@@ -16,6 +16,7 @@ Official community plugin collection and registry for [Nyxuri](https://github.co
 | --- | --- | --- | --- | --- |
 | `nvim` | `config` (`~/.config/nvim`) | Neovim config (LazyVim distribution with Chinese UI hints) | `nyxuri add https://github.com/ech678/nyxuri-plugins#plugins/nvim --enable` | [ruijieking](https://github.com/ruijieking) (from [Nyxuri#211](https://github.com/ech678/Nyxuri/pull/211)) |
 | `desktopwidgets` | `surface:desktop` | Modular desktop widgets (clock, weather, todo, notes, media, visualizer, editor) | `nyxuri add https://github.com/ech678/nyxuri-plugins#shell/desktopwidgets --enable` | [ech678](https://github.com/ech678) |
+| `browser-m3` | `service` | Sync Material You palette to Chromium browsers (MV3 theme extension + opt-in `pkexec` policy color after confirmation; Firefox is built into Nyxuri) | `nyxuri add https://github.com/ech678/nyxuri-plugins#shell/browser-m3 --enable` | [StarWhiteIsBusy](https://github.com/StarWhiteIsBusy) (from [Nyxuri#209](https://github.com/ech678/Nyxuri/pull/209)) |
 | `orbit-translate` | `config` (external repo) | One-shot selection translator for Niri / Wayland | `nyxuri add https://github.com/WALKERKILLER/orbit-translate --enable` | [WALKERKILLER](https://github.com/WALKERKILLER) |
 
 > In-repo plugins also accept `--path`: `nyxuri add https://github.com/ech678/nyxuri-plugins --path plugins/nvim --enable`.
